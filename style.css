@@ -1,0 +1,194 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+}
+
+body{
+  
+    font-family: Roboto;
+    background-color: black;
+}
+
+.wrapper{
+    width: 1440px;
+    margin: 0 auto;
+    background-color: #1C1C1C;
+    color: white;
+}
+
+.container{
+    width: 1143px;
+}
+
+header{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+header ul{
+    list-style: none;
+    display: flex;
+    gap: 40px;
+}
+
+button{
+    width: 165px;
+    height: 49px;
+    border-radius: 5px;
+    background-color: #f6762c;
+    color: white;
+    border: none;
+}
+
+.banner{
+width: 1440px;
+height: 720px;
+position: relative;
+}
+
+.banner img{
+    width: 1440px;
+    height: 720px;
+}
+
+.text{
+    position:  absolute;
+    top: 160px;
+    left: 160px;
+}
+
+.text h1{
+    font-size: 57px;
+    font-weight: 500;
+}
+
+.text p{
+    font-size: 18px;
+    font-weight: 400;
+}
+
+.cards{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 100px;
+}
+
+.card{
+width: 262px;
+height: 323px;
+background-color: #312f30;
+border-radius: 10px;
+text-align:center ;
+}
+
+.card img{
+width: 262px;
+height: 176px;
+}
+
+.card h4{
+font-size: 20px;
+font-weight: 400;
+margin-top: 15px;
+}
+
+.card p{
+font-size: 16px;
+font-weight: 400;
+margin-top: 15px;
+}
+
+.king{
+    width: 1440px;
+    background-color: #312f30;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 100px;
+    gap: 100px;
+}
+
+.king img{
+    width: 500px;
+    height: 450px;
+}
+
+.king-text h3{
+    font-size: 44px;
+    font-weight: 400;
+}
+
+.king-text p {
+    font-size: 16px;
+    font-weight: 400;
+}
+
+.king-text span{
+    font: size 16px; ;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    margin-left: 150px;
+    margin-top: 100px;
+
+}
+
+
+
+.images{
+    position: relative;
+    font-size: 30px;
+    font-weight: 500;
+}
+
+.images img {
+    width: 555px;
+    height: 300px;
+}
+.t-text {
+    position: absolute;
+    top: 0;
+    right: 0;
+}
+
+
+.down{
+    height: 170px;
+    background-color: #312f30;
+    border-top: 100px;
+    display: flex;
+    justify-content: space-around;
+   align-content: center; 
+}
+
+footer{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 381px;
+}
+
+footer p{
+    font-size: 16px;
+    font-weight: 500;
+}
+
+footer ul li{
+    font-size: 16px;
+    font-weight: 400;
+    color: #ccc;
+    list-style: none;
+    margin: 10px;
+}
